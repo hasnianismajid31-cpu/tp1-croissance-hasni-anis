@@ -55,3 +55,4 @@ Exécuter les cellules dans l'ordre pour reproduire l'analyse.
 Code : MIT.
 
 Données : CC-BY 4.0.
+![Courbes de croissance](results/courbes_croissance.png)
